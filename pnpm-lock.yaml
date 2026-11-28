@@ -33,11 +33,11 @@ importers:
         specifier: ^4.12.27
         version: 4.13.19
       marked:
-        specifier: ^15.0.12
-        version: 15.0.12
+        specifier: ^18.3.0
+        version: 18.3.0
       marked-terminal:
         specifier: 8.0.0
-        version: 8.0.0(marked@15.0.12)
+        version: 8.0.0(marked@18.3.0)
       p-queue:
         specifier: ^10.0.0
         version: 10.0.0
@@ -2494,9 +2494,9 @@ packages:
     peerDependencies:
       marked: '>=13 <19'
 
-  marked@15.0.12:
-    resolution: {integrity: sha512-8dD6FusOQSrpv9Z1rdNMdlSgQOIP880DHqnohobOmYLElGEqAL/JvxvuxZO16r4HtjTlfPRDC1hbvxC9dPN2nA==}
-    engines: {node: '>= 18'}
+  marked@18.3.0:
+    resolution: {integrity: sha512-ed8zmPXlBb3UfGXN5iHMQyMhFpdqLgoV5umUXx/Q1R+FW3q8VpqpyoKUwlENL9appo2UMvNLURDVaT3AMOryGA==}
+    engines: {node: '>= 20'}
     hasBin: true
 
   math-intrinsics@1.1.0:
@@ -6011,12 +6011,12 @@ snapshots:
 
   map-stream@0.0.7: {}
 
-  marked-terminal@8.0.0(marked@15.0.12):
+  marked-terminal@8.0.0(marked@18.3.0):
     dependencies:
       cli-table3: 0.6.5
       emphasize: 7.0.0
       image-dimensions: 2.6.0
-      marked: 15.0.12
+      marked: 18.3.0
       node-emoji: 2.2.0
       supports-hyperlinks: 4.6.0
       supports-terminal-graphics: 0.1.0
@@ -6024,7 +6024,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  marked@15.0.12: {}
+  marked@18.3.0: {}
 
   math-intrinsics@1.1.0: {}
 
